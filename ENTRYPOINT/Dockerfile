@@ -1,4 +1,4 @@
 FROM almalinux:9
-#ENTRYPOINT ["ping"]
+ENTRYPOINT ["ping"]
 CMD ["yahoo.com"]
 #CMD ["ping", "yahoo.com"]
