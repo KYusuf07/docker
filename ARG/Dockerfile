@@ -1,7 +1,7 @@
 ARG version
 FROM almalinux:${version:-9}
 ARG course="docker" \
-    trainer="sivakumar" \
+    trainer="Yusuf" \
     duration="10hrs"
 ENV course=${course} \
     trainer=${trainer}
